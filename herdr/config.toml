@@ -10,6 +10,13 @@ enabled = true
 name = "gruvbox"
 auto_switch = false
 
+[keys]
+prefix = "ctrl+a"
+navigate_workspace_up = ["up", "k"]
+navigate_workspace_down = ["down", "j"]
+navigate_pane_up = []
+navigate_pane_down = []
+
 [[keys.command]]
 key = "ctrl+r"
 type = "plugin_action"
